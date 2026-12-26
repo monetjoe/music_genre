@@ -6,7 +6,7 @@ on:
       - main
 
   schedule:
-    - cron: "0 17 * * *"
+    - cron: "23 15 * * *"
 
   workflow_dispatch: # 允许手动触发
 
